@@ -4,8 +4,11 @@
     box-sizing: border-box;
 }
 body{
-    background-color: #548687;
+    /* background-color: #548687; */
+    background-color:#013e37;
     text-align: center;
+    color: #96dba7;
+    
 }
 .container{
     margin-top: 2rem;
@@ -28,8 +31,56 @@ body{
 }
 
 .box{
+
     height: 18vmin;
     width: 18vmin;
+    border-radius: 2rem;
+    border: none;
+    box-shadow: 4px 4px 5px rgb(3, 3, 3);
+    font-size: 8vmin;
+    background-color: #ffefb3;
+    color:#789575;
+}
+#resetBtn{
+    color: #efe6dd;
+    background-color: #9a0002;
+    padding: 0.6rem 0.6rem;
+    margin-top: 2rem;
+    border-radius: 1rem;
+    font-size: 14px;
+    font-weight: 600;
 }
 
+.msg-container{
+    margin-top: 2rem;
+}
 
+#msg{
+    font-size: 25px;
+    font-weight: 700;
+    color: #d3f00a;
+}
+
+#new-btn{
+  color:#fbe311;
+    background-color: #261606;
+    padding: 0.6rem 0.6rem;
+    margin-top: 2rem;
+    border-radius: 1rem;
+    font-size: 14px;
+    font-weight: 600; 
+    border: 1px solid #fbe311 ; 
+    
+}
+
+#new-btn:hover{
+    color: #261606 ;
+    border: 2px solid #261606 ;  ; 
+    background-color: #fbe311;
+    transition: all 0.3 ease;
+    
+}
+
+.hide{
+    display: none;
+}
