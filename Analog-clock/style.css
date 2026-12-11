@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #111827;
+}
+
+.clock{
+    width: 20rem;
+    height: 20rem;
+    border: 8px solid white;
+    border-radius: 50%;
+}
+
+.clock-face{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.hand{
+    position: absolute;
+    top: 50%;
+    /* right: 50%; */
+    left: 0;
+    width: 50%;
+    height: 6px;
+    background-color: white;
+    transform-origin: 100%;
+    transform: rotate(90deg);
+    transition: all 0.05s;
+
+}
+
+.tick {
+  position: absolute;
+  top: 6px; 
+  left: 50%;
+  width: 3px;
+  height: 12px;
+  background-color: #a2a8d3;
+  border-radius: 2px;
+  transform-origin: 50% 146px;
+  transform: translateX(-50%) rotate(calc(var(--i) * 30deg));
+}
+
+.tick.major {
+  width: 4px;
+  height: 18px;
+  background-color: #ffffff;
+}
+
+.hour-hand{
+    width: 30%;
+    left: 20%;
+    height: 8px;
+    background-color: white;
+}
+
+.min-hand{
+    width: 40%;
+    left: 10%;
+    height: 5px;
+    background-color: lightgray;
+}
+
+.second-hand{
+    width: 50%;
+    height: 2px;
+    background-color: red;
+}
+
+.center-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  background-color: #e94560;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
