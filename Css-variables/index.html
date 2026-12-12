@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Update CSS Variables with JS</h2>
+    <div class="controls">
+
+        <!--  For spacing  -->
+
+        <label for="spacing">Spacing
+            <input type="range" id="spacing" min="10" max="200" value="100" data-sizing="px">
+        </label>
+
+        <!-- For blur -->
+
+        <label for="blur" >Blur
+            <input type="range" id="blur" name="blur" min="0" max="10" value="10" data-sizing="PX">
+        </label>
+
+        <!-- For base  -->
+
+        <label for="base">Base Color
+            <input type="color" id="base" name="base" value="#ffefb3">
+        </label>
+
+    </div>
+
+     <img src="profile.svg" alt="" class="bg-image"> 
+
+    <script src="script.js"></script>
+</body>
+</html>
