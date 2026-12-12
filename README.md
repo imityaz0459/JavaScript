@@ -35,6 +35,8 @@ JavaScript/
 ├── Rock-Paper-Scissors/
 ├── Student-Result-System/
 └── Tic-Tac-Toe/
+└── Analog Clock
+
 ```
 
 ## 🛠️ How Each Project Is Organized.
