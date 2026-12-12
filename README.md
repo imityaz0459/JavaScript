@@ -19,7 +19,7 @@ https://imityaz0459.github.io/JavaScript/<project-folder-name>/
 | 6 | [Rock Paper Scissors](/Rock-Paper-Scissors) | Play against the computer and see who wins each round | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Rock-Paper-Scissors/) |
 | 7 | [Currency Converter](/Currency-Converter) | Converts an amount from one currency to another | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Currency-Converter/) |
 | 8 | [Drum kit](/Drum-kit) | Generates sounds through the buttons | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Drum-kit/)
-| 9 | [Analog Clock](/Analog-clock/) | Shows real computer time | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Analog-clock)
+| 9 | [Analog Clock]/Analog-clock/) | Shows real computer time | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Analog-clock)
 
 > Add a new row here every time you push a new project.
 
