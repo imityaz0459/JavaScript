@@ -1,6 +1,43 @@
+:root{
+  --spacing:80px;
+  --blur:10px;
+  --base:#ffefb3;  
+}
+
 *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-direction: column;
+    background-color: #013e37;
+    color:var(--base);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    color: var(--base);
+}
+.controls{
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.bg-image{
+    padding: var(--spacing);
+    background:var(--base);
+    max-width:100%;
+    height: auto;
+    filter: blur(var(--blur));
+
+}
