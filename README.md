@@ -16,16 +16,16 @@ https://imityaz0459.github.io/JavaScript/<project-folder-name>/
 
 | # | Project | Description | Tech | Live Demo |
 |---|---------|-------------|------|-----------|
-| 1 | [ATM PIN Verification](ATM-Simulator/) | Prompts for name and PIN, checks it against a stored value, and handles cancelled/empty input cases | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/ATM-Simulator/) |
-| 2 | [Student Pass or Fail](Student-Result-System/) | Prompts for a student's name and marks, then shows a pass/fail result with checks for outstanding scores and invalid input | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Student-Result-System/) |
-| 3 | [Number Guessing Game](Number-Guessing-Game/) | The player guesses a hidden number and gets hints until they find it | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Number-Guessing-Game/) |
-| 4 | [Mini Bill Calculator](Mini-Bill-Calculator/) | Calculates a bill total from the entered items and amounts | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Mini-Bill-Calculator/) |
-| 5 | [Tic-Tac-Toe](Tic-Tac-Toe/) | Classic two-player X and O game with win and draw detection | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Tic-Tac-Toe/) |
-| 6 | [Rock Paper Scissors](Rock-Paper-Scissors/) | Play against the computer and see who wins each round | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Rock-Paper-Scissors/) |
-| 7 | [Currency Converter](Currency-Converter/) | Converts an amount from one currency to another | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Currency-Converter/) |
-| 8 | [Drum Kit](Drum-kit/) | Play drum sounds by pressing keys on your keyboard | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Drum-kit/) |
-| 9 | [Analog Clock](Analog-clock/) | Shows real computer time | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Analog-clock/) |
-| 10 | [CSS Variables](Css-variables/) | Live-updates image spacing, blur and color using sliders and a color picker | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Css-variables/) |
+| 1 | [ATM PIN Verification](ATM-Simulator/) | Verifies a user's PIN with input validation | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/ATM-Simulator/) |
+| 2 | [Student Pass or Fail](Student-Result-System/) | Shows a pass/fail result from a student's marks | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Student-Result-System/) |
+| 3 | [Number Guessing Game](Number-Guessing-Game/) | Guess the hidden number with hints | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Number-Guessing-Game/) |
+| 4 | [Mini Bill Calculator](Mini-Bill-Calculator/) | Calculates a bill total from items and amounts | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Mini-Bill-Calculator/) |
+| 5 | [Tic-Tac-Toe](Tic-Tac-Toe/) | Two-player game with win and draw detection | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Tic-Tac-Toe/) |
+| 6 | [Rock Paper Scissors](Rock-Paper-Scissors/) | Play against the computer | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Rock-Paper-Scissors/) |
+| 7 | [Currency Converter](Currency-Converter/) | Converts an amount between currencies | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Currency-Converter/) |
+| 8 | [Drum Kit](Drum-kit/) | Play drum sounds with your keyboard | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Drum-kit/) |
+| 9 | [Analog Clock](Analog-clock/) | A live analog clock with moving hour, minute and second hands | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Analog-clock/) |
+| 10 | [CSS Variables](Css-variables/) | Change image spacing, blur and color live with sliders | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Css-variables/) |
 
 > Add a new row here every time you push a new project.
 
