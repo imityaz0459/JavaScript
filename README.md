@@ -20,7 +20,7 @@ https://imityaz0459.github.io/JavaScript/<project-folder-name>/
 | 7 | [Currency Converter](/Currency-Converter) | Converts an amount from one currency to another | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Currency-Converter/) |
 | 8 | [Drum kit](/Drum-kit) | Generates sounds through the buttons | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Drum-kit/)
 | 9 | [Analog Clock](/Analog-clock/) | Shows real computer time | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Analog-clock)
-
+| 10| [CSS Variables](/Css-variables/) | Live-updates image spacing, blur and color using sliders and a color picker | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Css-variables)
 > Add a new row here every time you push a new project.
 
 ## 🗂️ Folder Structure.
@@ -35,7 +35,8 @@ JavaScript/
 ├── Rock-Paper-Scissors/
 ├── Student-Result-System/
 └── Tic-Tac-Toe/
-└── Analog Clock
+└── Analog Clock/
+└── Css-variables/
 
 ```
 
