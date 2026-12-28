@@ -8,7 +8,7 @@ Browse the projects, try the live demos, and read the code to see how each conce
 
 Every project is live in the browser at:
 
-```
+```text
 https://imityaz0459.github.io/JavaScript/<project-folder-name>/
 ```
 
@@ -25,15 +25,17 @@ https://imityaz0459.github.io/JavaScript/<project-folder-name>/
 | 7 | [Drum Kit](Drum-kit/) | Play drum sounds with your keyboard | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Drum-kit/) |
 | 8 | [Analog Clock](Analog-clock/) | A live analog clock with moving hour, minute and second hands | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Analog-clock/) |
 | 9 | [CSS Variables](Css-variables/) | Change image spacing, blur and color live with sliders | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Css-variables/) |
+| 10 | [Array Cardio](Array-cardio/) | Search, filter, and sort inventors using JavaScript array methods | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Array-cardio/) |
 
 > Add a new row here every time you push a new project.
 
 ## 🗂️ Folder Structure
 
-```
+```text
 JavaScript/
 ├── README.md
 ├── Analog-clock/
+├── Array-cardio/
 ├── Css-variables/
 ├── Currency-Converter/
 ├── Drum-kit/
@@ -64,7 +66,7 @@ git clone https://github.com/imityaz0459/JavaScript.git
 
 ## 📌 About
 
-This repo is a growing collection of JavaScript projects that put the major concepts of the language into practice, from variables, loops and functions to DOM manipulation, events and async code. Every project has a live demo and readable source code, so anyone can explore, learn and build on it.
+This repo is a growing collection of JavaScript projects that put the major concepts of the language into practice, from variables, loops and functions to DOM manipulation, events, array methods and async code. Every project has a live demo and readable source code, so anyone can explore, learn and build on it.
 
 ## 📫 Connect
 
