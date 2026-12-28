@@ -25,7 +25,7 @@ https://imityaz0459.github.io/JavaScript/<project-folder-name>/
 | 7 | [Drum Kit](Drum-kit/) | Play drum sounds with your keyboard | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Drum-kit/) |
 | 8 | [Analog Clock](Analog-clock/) | A live analog clock with moving hour, minute and second hands | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Analog-clock/) |
 | 9 | [CSS Variables](Css-variables/) | Change image spacing, blur and color live with sliders | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Css-variables/) |
-| 10 | [Array Cardio](Array-cardio/) | Search, filter, and sort inventors using JavaScript array methods | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Array-cardio/) |
+| 10 | [Array Cardio](Array-cardio/) | Search, filter, and sort inventors using JavaScript array methods | HTML, CSS, JS | [View](https://imityaz0459.github.io/JavaScript/Array-Cardio/) |
 
 > Add a new row here every time you push a new project.
 
