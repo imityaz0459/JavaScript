@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Cardio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Array Cardio</h1>
+    <p class="subtitle">Search, filter and sort a list of inventors</p>
+
+    <div class="panel">
+
+        <div class="controls-row">
+            <input type="text" id="search" placeholder="Search by name...">
+            <input type="number" id="from" placeholder="Born from (year)">
+            <input type="number" id="to" placeholder="Born to (year)">
+        </div>
+
+        <div class="controls-row">
+            <button class="sort-btn active" data-sort="none">Original order</button>
+            <button class="sort-btn" data-sort="born">Oldest born first</button>
+            <button class="sort-btn" data-sort="lived">Longest life first</button>
+        </div>
+
+        <div class="stats">
+            <span id="count"></span>
+            <span id="total"></span>
+        </div>
+
+        <ul id="list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
