@@ -1,66 +1,104 @@
-let studentName = prompt("Enter your name:-");
-let studentMarks = Number(prompt("Enter your marks:-"));
+const passingMarks = 33;
+const history = [];
 
-if(studentMarks <= 0 || studentMarks > 100){
-	alert("Invalid Marks");
-}else{
-	let grade;
-let passingMarks = "33";
-let result;
+const nameInput = document.getElementById("name");
+const marksInput = document.getElementById("marks");
+const errorEl = document.getElementById("error");
+const resultEl = document.getElementById("result");
+const historyEl = document.getElementById("history");
+const checkBtn = document.getElementById("check");
+const clearBtn = document.getElementById("clear");
 
-if (studentMarks >= passingMarks){
-	result = "Pass";
-}else{
-	result = "Fail";
+function getGrade(marks) {
+    if (marks >= 85) return "A";
+    if (marks >= 70) return "B";
+    if (marks >= 55) return "C";
+    if (marks >= passingMarks) return "D";
+    return "F";
 }
 
-if(studentMarks  >= 33 && studentMarks <= 50 ){
-	grade = "D"
+function getRemark(grade) {
+    switch (grade) {
+        case "A":
+            return "Excellent work";
+        case "B":
+            return "Good job";
+        case "C":
+            return "Fair effort";
+        case "D":
+            return "Barely passed";
+        default:
+            return "Needs improvement";
+    }
+}
 
-} else if(studentMarks > 50 && studentMarks <=75  ){
-	grade = "C";
-} else if(studentMarks > 75 && studentMarks <= 90 ){
-	grade = "B";
-}else if(studentMarks > 90 && studentMarks <= 100){
-	grade = "A";
+function showResult(student) {
+    resultEl.classList.remove("pass", "fail");
+    resultEl.classList.add(student.passed ? "pass" : "fail");
+
+    resultEl.innerHTML = `
+        <p><strong>${student.name}</strong> — ${student.marks}/100</p>
+        <p>Grade: <strong>${student.grade}</strong> (${student.passed ? "Pass" : "Fail"})</p>
+        <p>${student.remark}</p>
+    `;
+}
+
+function renderHistory() {
+    historyEl.innerHTML = "";
+
+    for (const item of history) {
+        const li = document.createElement("li");
+        li.innerHTML = `
+            <span>${item.name} (${item.grade})</span>
+            <span>${item.marks}/100 · ${item.passed ? "Pass" : "Fail"}</span>
+        `;
+        historyEl.appendChild(li);
+    }
 }
 
 
-let isRunning = true;
+checkBtn.addEventListener("click", () => {
+    const name = nameInput.value.trim();
+    const rawMarks = marksInput.value.trim();
+    const marks = Number(rawMarks);
 
-while (isRunning){
+    errorEl.textContent = "";
 
-	
-let menu = prompt("Menu\n 1. View Grade\n 2. View Pass/Fail Status\n 3. View Remarks\n 4. Exit");
+    if (!name) {
+        errorEl.textContent = "Please enter a student name.";
+        return;
+    }
 
-switch(menu){
-	case "1":
-		alert("Your Grade is:-" + grade);
-		break;
+    if (rawMarks === "" || Number.isNaN(marks)) {
+        errorEl.textContent = "Marks must be a valid number.";
+        return;
+    }
 
-	case "2":
-		alert("You are " + result );
-		break;
+    if (marks < 0 || marks > 100) {
+        errorEl.textContent = "Marks must be between 0 and 100.";
+        return;
+    }
 
-	case "3":
-		if(grade === "A"){
-			alert("Excellent!");
-		}else if(grade === "B" || grade === "C" ){
-			alert("Good");
-			
-		}else{
-			alert("Need improvement");
-		}
-		break;
+    const grade = getGrade(marks);
+    const passed = marks >= passingMarks;
+    const student = {
+        name,
+        marks,
+        grade,
+        passed,
+        remark: getRemark(grade),
+    };
 
-	case "4":
-		alert("Goodbye");
-		isRunning = false;
-		break;
+    history.push(student);
+    showResult(student);
+    renderHistory();
+});
 
-	default:
-		alert("Invalid choice");
-			}
-		}
-
-}
+clearBtn.addEventListener("click", () => {
+    nameInput.value = "";
+    marksInput.value = "";
+    errorEl.textContent = "";
+    resultEl.innerHTML = "";
+    resultEl.classList.remove("pass", "fail");
+    nameInput.focus();
+});

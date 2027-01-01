@@ -3,10 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Result System</title>
+    <title>Student Result Card</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <h1>Student Result Card</h1>
+
+    <div class="form-box">
+        <label>Student Name
+            <input type="text" id="name" name="name">
+        </label>
+
+        <label>Marks (0-100)
+            <input type="number" id="marks" name="marks" min="0" max="100">
+        </label>
+
+        <p id="error"></p>
+
+        <button id="check">Check Result</button>
+        <button id="clear">Clear</button>
+    </div>
+
+    <div id="result" class="result-card"></div>
+
+    <h2>History</h2>
+    <ul id="history"></ul>
 
     <script src="script.js"></script>
 </body>
